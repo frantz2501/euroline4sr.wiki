@@ -1,5 +1,7 @@
 # La famille
 
+![](euroline4sr/02-Divided.jpg)
+
 Bloqué dans les bouchons Porte d'Orléans, Enguerrand soupira : son compte P2 avait une fois de plus perdu tous ses followers. Il ne comprenait pas : régulièrement, quand ses mémoires d'opération plus ou moins fictives commençaient à trouver un public, un accident technique venait tout gâcher. Il avait tenté de donner des formations sur le terrassement opérationnel, mais à chaque fois ses interlocuteurs avaient perdu ses coordonnées et il n'avait pas été rappelé.
 
 Le commlink sonna : il avait un message de Casse-Burnes, plus connue sous le surnom “Mamie Javel” ou Javel. Sa documentaliste lui reprochait d'avoir encore vidé sa poubelle dans le mauvais conteneur, c'était mauvais pour la planète, etc., etc… Il regrettait le temps où Zborg, enfin Erwann, était un simple homme de ménage. Mais à présent il rendait de plus en plus de services et n'était pas souvent au bureau pour accomplir sa première mission. Enguerrand, ou Passe-Partout comme l'appelaient ses collègues à son grand désarroi, lissa machinalement sa barbe de hispter qu'il entretenait avec soin. Il avait essayé l'Alloa mais se demandait s'il allait continuer.
