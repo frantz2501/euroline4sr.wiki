@@ -1,6 +1,6 @@
 # La famille
 
-![](euroline4sr/02-Divided.jpg)
+![](github.com/frantz2501/euroline4sr/02-Divided.jpg)
 
 Bloqué dans les bouchons Porte d'Orléans, Enguerrand soupira : son compte P2 avait une fois de plus perdu tous ses followers. Il ne comprenait pas : régulièrement, quand ses mémoires d'opération plus ou moins fictives commençaient à trouver un public, un accident technique venait tout gâcher. Il avait tenté de donner des formations sur le terrassement opérationnel, mais à chaque fois ses interlocuteurs avaient perdu ses coordonnées et il n'avait pas été rappelé.
 
