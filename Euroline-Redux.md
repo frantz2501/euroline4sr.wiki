@@ -1,5 +1,7 @@
 Welcome to the euroline4sr wiki!
 
+## [[SolMedia News]]
+
 ## Nouvelles
 * [[La famille]]
 * [[Le diner]]
