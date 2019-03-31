@@ -9,6 +9,8 @@ Welcome to the euroline4sr wiki!
 ## PNJ
 * [[Sophia Galouzeau de Rochefort]], elfe, journaliste "indépendante" pour Sol Media News
 * [[Valeri Korkorov]], russe, rencontré dans le lobby du Carlton de Lille
+* [[Marc de Rohan]], noble elfe un peu dégénéré
+* [[Gérard Bensoussan]], avocat, fixer, humaniste à sa manière
 
 ## Parties
 * [[Partie 1]]
