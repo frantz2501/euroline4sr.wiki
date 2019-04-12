@@ -11,6 +11,8 @@ Welcome to the euroline4sr wiki!
 * [[Valeri Korkorov]], russe, rencontré dans le lobby du Carlton de Lille
 * [[Marc de Rohan]], noble elfe un peu dégénéré
 * [[Gérard Bensoussan]], avocat, fixer, humaniste à sa manière
+* [[Igmar]], fixer à Hambourg et manager d'une boite de nuit
+* [[Emeli Nielson]], decker à Hambourg
 
 ## Parties
 * [[Partie 1]]
